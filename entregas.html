@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRN Entregas Rápidas</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --azul: #003399;
+    --verde: #25d366;
+    --preto: #0a0a0a;
+    --cinza: #1c1c1c;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--preto);
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #000;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: var(--verde);
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('BRNENTREGAS.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+/* BOTÃO */
+.btn {
+    background: var(--verde);
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SEÇÕES */
+.section {
+    padding: 70px 5%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* SOBRE */
+.sobre p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* DESTAQUE */
+.destaque {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+
+.destaque img {
+    max-width: 450px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.destaque-texto {
+    flex: 1;
+}
+
+/* SERVIÇOS */
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--cinza);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid var(--verde);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* CREDIBILIDADE */
+.credibilidade {
+    background: #111;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.credibilidade h2 {
+    margin-bottom: 20px;
+}
+
+.credibilidade p {
+    color: #bbb;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CONTATO */
+.contato p {
+    color: #ccc;
+}
+
+/* WHATS */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--verde);
+    color: white;
+    padding: 18px;
+    border-radius: 50%;
+    font-size: 28px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BRN ENTREGAS</div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>ENTREGAS RÁPIDAS E SEGURAS</h1>
+        <p>Motoboy profissional em São Paulo e região</p>
+        <a href="https://wa.me/5511962403097" class="btn" target="_blank">
+            FALAR NO WHATSAPP
+        </a>
+    </div>
+</section>
+
+<section class="section sobre">
+    <h2>Sobre a Empresa</h2>
+    <p>
+        A BRN Entregas atua com profissionalismo no setor de logística rápida,
+        oferecendo soluções eficientes para empresas e clientes particulares.
+        Nosso compromisso é garantir agilidade, segurança e pontualidade em cada entrega.
+    </p>
+</section>
+
+<section class="section destaque">
+    <img src="entregador ia.png" alt="Motoboy">
+    
+    <div class="destaque-texto">
+        <h2>Agilidade e Confiança</h2>
+        <p>
+            Trabalhamos com foco total na satisfação do cliente, realizando
+            entregas urgentes, documentos e pequenos volumes com rapidez e responsabilidade.
+        </p>
+
+        <p><strong>Telefone:</strong> (11) 96240-3097</p>
+        <p><strong>Email:</strong> brnentregasrapidas@gmail.com</p>
+        <p><strong>Endereço:</strong><br>
+        Rua Sansão Alves dos Santos, 433<br>
+        Conjunto 62 - Sala 02</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Serviços</h2>
+
+    <div class="servicos">
+        <div class="card">
+            <h3>Entrega Expressa</h3>
+            <p>Coleta e entrega no menor tempo possível.</p>
+        </div>
+
+        <div class="card">
+            <h3>Empresas</h3>
+            <p>Parcerias fixas para sua operação diária.</p>
+        </div>
+
+        <div class="card">
+            <h3>Documentos</h3>
+            <p>Segurança e sigilo em cada transporte.</p>
+        </div>
+    </div>
+</section>
+
+<section class="credibilidade">
+    <h2>Por que escolher a BRN Entregas?</h2>
+    <p>
+        ✔ Atendimento rápido e direto via WhatsApp<br>
+        ✔ Compromisso com horários e prazos<br>
+        ✔ Profissionalismo e responsabilidade<br>
+        ✔ Atendimento em São Paulo e região<br><br>
+        Trabalhamos para oferecer um serviço confiável, eficiente e com total transparência.
+    </p>
+</section>
+
+<section class="section contato">
+    <h2>Fale Conosco</h2>
+    <p>Entre em contato agora mesmo e solicite seu serviço.</p>
+</section>
+
+<a href="https://wa.me/5511962403097" class="whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
